@@ -112,7 +112,8 @@ After evaluating multiple ML models (Logistic Regression, SVM, Naive Bayes, Rand
 
 The confusion matrix provides insight into how well the model performs for each issue category.
 
-![Confusion Matrix](images/confusion_matrix.png)
+![Confusion Matrix](ConfusionMatrix.png)
+
 
 ---
 
